@@ -13,6 +13,26 @@
     "sha256": "1e512813573b846e6ff3a6c92f74c17bf1aede6b51166ce0c1bef1249e99d8b1",
     "size": 12067
   },
+  "screenshots": [
+    {
+      "url": "https://github.com/ray-language/ray-sublime-extensions/releases/download/rayala.sqlite-0.1.0/table.png",
+      "sha256": "f54de539517f12a8956aac465ca38a99122667820a443e6c16ff43b136afb8b5",
+      "size": 295311,
+      "caption": "A database opened as a table sheet, and its schema in the side bar"
+    },
+    {
+      "url": "https://github.com/ray-language/ray-sublime-extensions/releases/download/rayala.sqlite-0.1.0/query.png",
+      "sha256": "a45464941aa75898b37b5731f15625093026ae0b5408e6f02ab4fc999cd8047b",
+      "size": 194846,
+      "caption": "A query sheet: the statement above, its rows under it"
+    },
+    {
+      "url": "https://github.com/ray-language/ray-sublime-extensions/releases/download/rayala.sqlite-0.1.0/chart.png",
+      "sha256": "50063bc93c77db334594e8a27198d0dbfcbd2b94373fa210c8a7d0da9f2b2809",
+      "size": 98700,
+      "caption": "SQLite: Chart… draws a query's result on the extension's own page"
+    }
+  ],
   "readme": {
     "url": "https://github.com/ray-language/ray-sublime-extensions/releases/download/rayala.sqlite-0.1.0/README.md",
     "sha256": "0722f01d34b65f73b32acad65605a6ea2c0bd36d87caeaa54b7114e4f5e3550b",
