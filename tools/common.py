@@ -12,7 +12,7 @@ EXTENSIONS = os.path.join(ROOT, "extensions")
 
 ID = re.compile(r"^[a-z0-9][a-z0-9-]*(\.[a-z0-9][a-z0-9-]*)+$")
 VERSION = re.compile(r"^\d+\.\d+\.\d+([-+].*)?$")
-KEYS = {"any", "macos-aarch64", "macos-x86_64", "linux-x86_64", "linux-aarch64", "windows-x86_64"}
+KEYS = {"any", "macos-aarch64", "macos-x86_64", "linux-x86_64", "linux-aarch64", "windows-x86_64", "windows-aarch64"}
 SHA = re.compile(r"^[0-9a-f]{64}$")
 
 # What an extension is for, to filter by. A fixed list, so they mean the same

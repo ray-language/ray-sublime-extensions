@@ -10,8 +10,9 @@ this repo's by default).
 1. Build a zip of your extension: `extension.json` at the top of the zip, or
    inside one folder. A service or server you ship as a binary goes in one zip
    per platform (`macos-aarch64`, `macos-x86_64`, `linux-x86_64`,
-   `linux-aarch64`, `windows-x86_64` — the `platform()-arch()` key raylang's
-   `std/update` uses); one with no binaries is a single `any` zip.
+   `linux-aarch64`, `windows-x86_64`, `windows-aarch64` — the
+   `platform()-arch()` key raylang's `std/update` uses); one with no binaries
+   is a single `any` zip.
 2. Put the zips somewhere they are served over **https** and will not change
    (a GitHub release of your own repo is the usual place).
 3. Add or change `extensions/<id>.json` (see below) and run
