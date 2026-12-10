@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-09T21:09:42Z",
+  "generated": "2026-12-10T04:17:00Z",
   "extensions": {
     "rayala.hello": {
-      "downloads": 24,
+      "downloads": 30,
       "stars": 0,
       "up": 0,
       "down": 0,
       "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/4"
     },
     "rayala.sqlite": {
-      "downloads": 36,
+      "downloads": 54,
       "stars": 0,
       "up": 0,
       "down": 0,
       "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/7"
     },
     "rayala.todos": {
-      "downloads": 23,
+      "downloads": 27,
       "stars": 0,
       "up": 0,
       "down": 0,
