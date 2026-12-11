@@ -12,6 +12,14 @@
     "sha256": "af46344e9543d8c8b18f1d6e2b2a4d49abb8f691c0dcf8417cb482c9374c5807",
     "size": 19106
   },
+  "screenshots": [
+    {
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.1/screenshot-hover.png",
+      "sha256": "7276156cc83e48c31ae76713e43d751143de7f43fd2e813d9c7265dc23686272",
+      "size": 243359,
+      "caption": "A word that is not in the list, and the ones close to it"
+    }
+  ],
   "readme": {
     "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.1/README.md",
     "sha256": "e02b314891f5966e96bed3c1ab58ecd5d5cbee9f60eb9b09d988671a32c77ca9",

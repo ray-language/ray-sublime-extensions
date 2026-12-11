@@ -13,6 +13,14 @@
     "sha256": "95851c7e100b4d1de7aca09d5cfc7f3f3fbd800c05d8bc4b57efb4341cc357c6",
     "size": 18671
   },
+  "screenshots": [
+    {
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.1/screenshot-keys.png",
+      "sha256": "0e5d1110db137860db0e9d3b33dacf40b4a37a6abbd6fddb0519505ede1de396",
+      "size": 184238,
+      "caption": "The keys grouped by prefix; a hash opened as rows"
+    }
+  ],
   "readme": {
     "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.1/README.md",
     "sha256": "972ded009100da6228fb0e58cdcdd5823603eb06428b1aa3167030051d22c049",

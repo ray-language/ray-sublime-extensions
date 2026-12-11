@@ -12,6 +12,14 @@
     "sha256": "64ae74f2939a3e9e4316234992fa928a139b623e6620cf551f3ebb2bf89220c7",
     "size": 17091
   },
+  "screenshots": [
+    {
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.1/screenshot-color.png",
+      "sha256": "fd1977bfec47d5d16cfc20223abb86e78a7893ffc225b1cd9caa0888d8877208",
+      "size": 334532,
+      "caption": "A color on hover: its sample, and the same color written as hex, rgb() and hsl()"
+    }
+  ],
   "readme": {
     "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.1/README.md",
     "sha256": "3aeab210bbf262d1913bc9c26ed464e40d3e1bb3e8f410e099ab7dcd9f9f8f03",

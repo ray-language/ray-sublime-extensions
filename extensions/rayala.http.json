@@ -12,6 +12,14 @@
     "sha256": "3536ff7123bf6c55bbbfdc96d299b24474e1001e9f18db974b094ef9fd61ea52",
     "size": 17373
   },
+  "screenshots": [
+    {
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.1/screenshot-response.png",
+      "sha256": "7b74f606cb9cc00896fe5f85df64a4b0bf7223fb4be9bbff651706f1ff34f10f",
+      "size": 557640,
+      "caption": "A request sent from an .http file: the answer laid out in a buffer, its headers in the Output panel"
+    }
+  ],
   "readme": {
     "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.1/README.md",
     "sha256": "d472a87711858540130601d756d2ab6a8c17b02d33b1116f5c57121fc9b0347b",

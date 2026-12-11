@@ -13,6 +13,14 @@
     "sha256": "1e512813573b846e6ff3a6c92f74c17bf1aede6b51166ce0c1bef1249e99d8b1",
     "size": 12067
   },
+  "screenshots": [
+    {
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.0/screenshot-table.png",
+      "sha256": "c0aaca5fdc2fd1994cabd5788408ee305cb7925e9e97f15e79d22a67a98dc189",
+      "size": 333455,
+      "caption": "A PostgreSQL database's tables and columns; a table's rows in a query sheet"
+    }
+  ],
   "readme": {
     "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.0/README.md",
     "sha256": "141ae02c2b63aa518ee73a2e2a1b6aeb0289805407543eb05d087013d5bb9d32",

@@ -12,6 +12,14 @@
     "sha256": "8dbafb03cca6f706e618a8708508519d3f03ab4d57801f05db849aa89ee81d1a",
     "size": 18358
   },
+  "screenshots": [
+    {
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.1/screenshot-findings.png",
+      "sha256": "188b1389e1f07539cc7323d9b51676e62ee88443ce7c8c975b4ab36109c7b660",
+      "size": 345569,
+      "caption": "ShellCheck's and Ruff's findings, underlined in the file and listed in the Output panel"
+    }
+  ],
   "readme": {
     "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.1/README.md",
     "sha256": "a59e1a70046d05f7a22b4bdf7340bc981eee2a8f7f8a10919887aad7cb37ecae",

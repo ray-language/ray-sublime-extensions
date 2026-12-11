@@ -12,6 +12,14 @@
     "sha256": "b2fc58e99c41df599f5cba90419e8ebdaa38c083036521b8c5148305df39d3c6",
     "size": 20105
   },
+  "screenshots": [
+    {
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.1/screenshot-tree.png",
+      "sha256": "e6dc3bba2c647d07c6d4476f7f9fcef6c2a4dd3a76451de22591a6f19cc4a9be",
+      "size": 375663,
+      "caption": "A settings file as a tree; the path of the caret's key in the status bar"
+    }
+  ],
   "readme": {
     "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.1/README.md",
     "sha256": "066fb57059f64597b92ae8abb796d6f8d09441200479dec3f29ee496c3db53e2",
