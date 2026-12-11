@@ -1,0 +1,32 @@
+{
+  "id": "rayala.black",
+  "name": "Black",
+  "description": "Formats Python with Black.",
+  "publisher": "rayala",
+  "homepage": "https://github.com/ray-language/ray-sublime-official-extensions/tree/main/rayala.black",
+  "categories": [
+    "formatters"
+  ],
+  "readme": {
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.black-0.1.0/README.md",
+    "sha256": "c9d70b70a6325a12b715bf19bf4ddea957368f38334dd91f9eb570008432cf78",
+    "size": 755
+  },
+  "versions": [
+    {
+      "version": "0.1.0",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process"
+      ],
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.black-0.1.0/rayala.black-0.1.0.zip",
+          "sha256": "c0b596d6e990f5243162b1daa7d58d4b8046ec50ffe2a9dd2d0db5e585b73547",
+          "size": 887
+        }
+      }
+    }
+  ]
+}
