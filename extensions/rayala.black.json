@@ -7,12 +7,32 @@
   "categories": [
     "formatters"
   ],
+  "icon": {
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.black-0.1.1/icon.png",
+    "sha256": "4977cfabc00440efeff1e945565ecd8160893e56118b887f6234b9187fdcbe01",
+    "size": 18092
+  },
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.black-0.1.0/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.black-0.1.1/README.md",
     "sha256": "c9d70b70a6325a12b715bf19bf4ddea957368f38334dd91f9eb570008432cf78",
     "size": 755
   },
   "versions": [
+    {
+      "version": "0.1.1",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process"
+      ],
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.black-0.1.1/rayala.black-0.1.1.zip",
+          "sha256": "0917715d244655178206974b4fa28080e94931d0773960533ed67168e478129f",
+          "size": 18627
+        }
+      }
+    },
     {
       "version": "0.1.0",
       "engines": "^0.1.26",

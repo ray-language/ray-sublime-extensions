@@ -8,16 +8,56 @@
     "tools"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.0/icon.png",
-    "sha256": "1e512813573b846e6ff3a6c92f74c17bf1aede6b51166ce0c1bef1249e99d8b1",
-    "size": 12067
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.1/icon.png",
+    "sha256": "b2fc58e99c41df599f5cba90419e8ebdaa38c083036521b8c5148305df39d3c6",
+    "size": 20105
   },
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.0/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.1/README.md",
     "sha256": "066fb57059f64597b92ae8abb796d6f8d09441200479dec3f29ee496c3db53e2",
     "size": 1987
   },
   "versions": [
+    {
+      "version": "0.1.1",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.1/rayala.jsontree-0.1.1-macos-aarch64.zip",
+          "sha256": "3df7b46a838b2f24309a4a9b2538a8c6c9f6bf36fa8281833081c4183468fba8",
+          "size": 475763
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.1/rayala.jsontree-0.1.1-macos-x86_64.zip",
+          "sha256": "6cfc51c683be3ab5aa001a2a5e3e4b2475e2e0d3505cc1d35f3a34198d7c46bf",
+          "size": 499765
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.1/rayala.jsontree-0.1.1-linux-x86_64.zip",
+          "sha256": "9eea000342149aab8a6cebd583dca2d522e98d7308681dfdc173448fcc4fd200",
+          "size": 536205
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.1/rayala.jsontree-0.1.1-linux-aarch64.zip",
+          "sha256": "a134bce7956eeebd212c2900bf0ef53b2c991268c132f3a90ec8b85937cfa579",
+          "size": 534749
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.1/rayala.jsontree-0.1.1-windows-x86_64.zip",
+          "sha256": "c46517069f827386cc0f22db77efea606b6669d2ed9d0c5971c86694b6b631f1",
+          "size": 428440
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.1/rayala.jsontree-0.1.1-windows-aarch64.zip",
+          "sha256": "bef4887fe7d6e1f3101cab27a09eb85b959bc528cd06beda5f9a6f669cb2ee4a",
+          "size": 368751
+        }
+      }
+    },
     {
       "version": "0.1.0",
       "engines": "^0.1.26",

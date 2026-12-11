@@ -7,12 +7,32 @@
   "categories": [
     "formatters"
   ],
+  "icon": {
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.prettier-0.1.1/icon.png",
+    "sha256": "5ae00317908f2b113068662541780b3cc03f955d63d563b4e5b653bdc9147555",
+    "size": 16821
+  },
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.prettier-0.1.0/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.prettier-0.1.1/README.md",
     "sha256": "cd13d846b8388d75502dffc3966f5ce0fc62c9c51e35ec64de180ebe036d633d",
     "size": 918
   },
   "versions": [
+    {
+      "version": "0.1.1",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process"
+      ],
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.prettier-0.1.1/rayala.prettier-0.1.1.zip",
+          "sha256": "f839ee592aea5fc0fe7aba279e103aed403981606667b46ee10b9b4f5c8074df",
+          "size": 17535
+        }
+      }
+    },
     {
       "version": "0.1.0",
       "engines": "^0.1.26",
