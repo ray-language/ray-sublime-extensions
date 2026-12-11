@@ -8,24 +8,64 @@
     "linters"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.1/icon.png",
-    "sha256": "8dbafb03cca6f706e618a8708508519d3f03ab4d57801f05db849aa89ee81d1a",
-    "size": 18358
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.2/icon.png",
+    "sha256": "6cde27a727b6dcb829dff64c594b92bd219c586332c81e738d18063b2f7ee8f1",
+    "size": 9792
   },
   "screenshots": [
     {
-      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.1/screenshot-findings.png",
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.2/screenshot-findings.png",
       "sha256": "188b1389e1f07539cc7323d9b51676e62ee88443ce7c8c975b4ab36109c7b660",
       "size": 345569,
       "caption": "ShellCheck's and Ruff's findings, underlined in the file and listed in the Output panel"
     }
   ],
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.1/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.2/README.md",
     "sha256": "a59e1a70046d05f7a22b4bdf7340bc981eee2a8f7f8a10919887aad7cb37ecae",
     "size": 2397
   },
   "versions": [
+    {
+      "version": "0.1.2",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.2/rayala.lint-0.1.2-macos-aarch64.zip",
+          "sha256": "dc8d9aec0de230540ce3427a50841cdf7e9236da07d166cc82e79bf95ffcab23",
+          "size": 492591
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.2/rayala.lint-0.1.2-macos-x86_64.zip",
+          "sha256": "9095bdf1e47f6a6082ee252d5094d21b6c937c9e41911fc540c9210e674ad597",
+          "size": 517462
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.2/rayala.lint-0.1.2-linux-x86_64.zip",
+          "sha256": "1fe1d262101ebbe2135fe3d6d04333dd3e226a9b72d1d4413642c8449800a7f5",
+          "size": 558465
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.2/rayala.lint-0.1.2-linux-aarch64.zip",
+          "sha256": "daa35fa58363309456366ac317923633a77b5fca8d4b85235a80faf750227e2f",
+          "size": 554802
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.2/rayala.lint-0.1.2-windows-x86_64.zip",
+          "sha256": "2df1102202a2feea75d88fef8f13f680fedf4a54facf6bbdc879c07c9723decb",
+          "size": 462254
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.lint-0.1.2/rayala.lint-0.1.2-windows-aarch64.zip",
+          "sha256": "4ae49dacddb0b368e81dc40a9b7050b48e76d4c842d377e7a995916402f9058e",
+          "size": 397489
+        }
+      }
+    },
     {
       "version": "0.1.1",
       "engines": "^0.1.26",

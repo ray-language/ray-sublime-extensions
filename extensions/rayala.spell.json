@@ -8,24 +8,64 @@
     "tools"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.1/icon.png",
-    "sha256": "af46344e9543d8c8b18f1d6e2b2a4d49abb8f691c0dcf8417cb482c9374c5807",
-    "size": 19106
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.2/icon.png",
+    "sha256": "62ddd6fce4e98f325736f91df075a1e7f4a21a7d1d98b874a439d4ead9b217c8",
+    "size": 10828
   },
   "screenshots": [
     {
-      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.1/screenshot-hover.png",
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.2/screenshot-hover.png",
       "sha256": "7276156cc83e48c31ae76713e43d751143de7f43fd2e813d9c7265dc23686272",
       "size": 243359,
       "caption": "A word that is not in the list, and the ones close to it"
     }
   ],
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.1/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.2/README.md",
     "sha256": "e02b314891f5966e96bed3c1ab58ecd5d5cbee9f60eb9b09d988671a32c77ca9",
     "size": 1960
   },
   "versions": [
+    {
+      "version": "0.1.2",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.2/rayala.spell-0.1.2-macos-aarch64.zip",
+          "sha256": "673efd516cbb5f49c5542c06dade953fa8a521e4c3ab8c11ae4aeaf11ad24ac9",
+          "size": 439491
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.2/rayala.spell-0.1.2-macos-x86_64.zip",
+          "sha256": "b8e1ead209a302217f52aa62aa25c00d2b02e99530effe644dea3fc724e1490b",
+          "size": 461108
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.2/rayala.spell-0.1.2-linux-x86_64.zip",
+          "sha256": "0c661f54d5b5d4d8bba9c09403dda4453515cb722d942dfdb15da5684dace077",
+          "size": 494972
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.2/rayala.spell-0.1.2-linux-aarch64.zip",
+          "sha256": "2b79238101209cf9e66bf69206fa7a969fd2422d2997856b61948581aa6079aa",
+          "size": 493758
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.2/rayala.spell-0.1.2-windows-x86_64.zip",
+          "sha256": "e513fc386705e1122c5a84e0e3abcf8bad86bcebc669bf7afcedfa6816a965aa",
+          "size": 383132
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.2/rayala.spell-0.1.2-windows-aarch64.zip",
+          "sha256": "7f260c1b5bf7e49ffbca6e41350135421d7f175c01b8050ca9f1113c088e7769",
+          "size": 324200
+        }
+      }
+    },
     {
       "version": "0.1.1",
       "engines": "^0.1.26",

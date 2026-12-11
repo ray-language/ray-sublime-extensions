@@ -8,24 +8,65 @@
     "tools"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.1/icon.png",
-    "sha256": "89ac45ea60eda9a40dbb6fdee8629674e26188c39c6aab0b1481ccc67466f24d",
-    "size": 19278
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.2/icon.png",
+    "sha256": "78b68af5f9cfe547c9b4a4d6842ef6004479333defd612d339d4016c9a0d16bd",
+    "size": 9758
   },
   "screenshots": [
     {
-      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.1/screenshot-preview.png",
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.2/screenshot-preview.png",
       "sha256": "388f4547ba0945d134c5c105d3549ab35d8ad537d0a5d31eb131e8b2d54e9893",
       "size": 267813,
       "caption": "A Mermaid diagram, a formula and a table, drawn in the preview"
     }
   ],
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.1/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.2/README.md",
     "sha256": "4f7676d63b358ec9955d3c7580a95e0c5921137b2bce115740dc6681487ed7ae",
     "size": 3007
   },
   "versions": [
+    {
+      "version": "0.1.2",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process",
+        "network:cdn.jsdelivr.net"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.2/rayala.mdpreview-0.1.2-macos-aarch64.zip",
+          "sha256": "5efd2ae3b3111dac44de057d809b60f210361eadd4d7b29a091e9afccdcadb29",
+          "size": 1254214
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.2/rayala.mdpreview-0.1.2-macos-x86_64.zip",
+          "sha256": "51ae486a423fa843e0b178b3dc635098db568716375105d393c097dfef4f5bbe",
+          "size": 1334468
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.2/rayala.mdpreview-0.1.2-linux-x86_64.zip",
+          "sha256": "b2be44b28afcb24073e1a235e202d3ad28aab19aeef67101b648850156f6f0de",
+          "size": 1421194
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.2/rayala.mdpreview-0.1.2-linux-aarch64.zip",
+          "sha256": "67c30dafa4aeb877bbf2fe15c5adc0b50f6df867fd2d5b3ff978882db922c1f3",
+          "size": 1382228
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.2/rayala.mdpreview-0.1.2-windows-x86_64.zip",
+          "sha256": "c79290e3b8ab56a9dfafda869b369df411c9ea2ff965281a44977c86613ff9c2",
+          "size": 1256192
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.2/rayala.mdpreview-0.1.2-windows-aarch64.zip",
+          "sha256": "c27c6d84b1a3b661873d09273769985f71f87035389d5c466acff45355f81d6a",
+          "size": 1154508
+        }
+      }
+    },
     {
       "version": "0.1.1",
       "engines": "^0.1.26",

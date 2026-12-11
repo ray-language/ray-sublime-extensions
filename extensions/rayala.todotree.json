@@ -9,24 +9,65 @@
     "agent"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.1/icon.png",
-    "sha256": "af2b6b68bfc85e8596e76ee4eb6e2948a2cdfded324d4519046ee7e87eec3e89",
-    "size": 17202
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.2/icon.png",
+    "sha256": "b92e09f002410cdf6b3d6d7eb7b60c49a2252a7283d19174bd6361d67ac96b7d",
+    "size": 8858
   },
   "screenshots": [
     {
-      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.1/screenshot-notes.png",
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.2/screenshot-notes.png",
       "sha256": "3bb53a881c25b258b5111ac355eea2ccdd34c89514c002a2d3afa43b9fab4949",
       "size": 377202,
       "caption": "The project's TODO, FIXME and HACK notes, by file"
     }
   ],
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.1/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.2/README.md",
     "sha256": "106c581e26e4a37db35fab108125fde8585ad3b83bc33776676bad78b814df46",
     "size": 1307
   },
   "versions": [
+    {
+      "version": "0.1.2",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process",
+        "files"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.2/rayala.todotree-0.1.2-macos-aarch64.zip",
+          "sha256": "5b804b03c38f0934e8aa8068b7f3b2cc258c74401f3f6be54a8f789a9be5e6e5",
+          "size": 486689
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.2/rayala.todotree-0.1.2-macos-x86_64.zip",
+          "sha256": "752afdc7c246e649c3b707b8c9a7e486d216b56519b653729cc8023826bd8e18",
+          "size": 513049
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.2/rayala.todotree-0.1.2-linux-x86_64.zip",
+          "sha256": "7df43a9454e47f6c5bd56b2db96e841c52ac5517cba85f9dfa533934d14338a0",
+          "size": 554505
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.2/rayala.todotree-0.1.2-linux-aarch64.zip",
+          "sha256": "25bdc413985112cc56082458d7319b388229bd189700a7c9056841c9c5de0f15",
+          "size": 549169
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.2/rayala.todotree-0.1.2-windows-x86_64.zip",
+          "sha256": "bf5fe6a5a3cc89213b03044f40660f63000893cf2b402cba811d6b024794d1e2",
+          "size": 457014
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.2/rayala.todotree-0.1.2-windows-aarch64.zip",
+          "sha256": "ccb74e381f83804368e0669c7159f2356642cee664d4c2b3231021b0aa2dc197",
+          "size": 392529
+        }
+      }
+    },
     {
       "version": "0.1.1",
       "engines": "^0.1.26",

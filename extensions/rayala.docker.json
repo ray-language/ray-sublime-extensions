@@ -8,24 +8,64 @@
     "tools"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.1/icon.png",
-    "sha256": "a6c8570d8ce20cc2aa7611023be11c0cf15a3646f4c093bab13a20309373cfb2",
-    "size": 15876
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.2/icon.png",
+    "sha256": "343561e49ee882a9af39e1a4ac24db58955486d292b6223329f20b9a1302fa48",
+    "size": 7528
   },
   "screenshots": [
     {
-      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.1/screenshot-panel.png",
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.2/screenshot-panel.png",
       "sha256": "3b772a8fb81dd6fa50e56bafee4b02309164a5ad0688043a84da04939248a5f7",
       "size": 353205,
       "caption": "The containers and images in a panel, beside the compose file"
     }
   ],
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.1/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.2/README.md",
     "sha256": "4767762ae3c202f030fd647d77a270fd37e0f1d971e94a017b348d35a84c1faa",
     "size": 2321
   },
   "versions": [
+    {
+      "version": "0.1.2",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.2/rayala.docker-0.1.2-macos-aarch64.zip",
+          "sha256": "d59354f8980e86e25d13f602dd0ef7f435bf6f8ec108f1c564071817b223cba4",
+          "size": 565931
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.2/rayala.docker-0.1.2-macos-x86_64.zip",
+          "sha256": "9e99fb1fc4fb326274b707255976b31d3752cbb187a10a1ea6658bbc521072ea",
+          "size": 597494
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.2/rayala.docker-0.1.2-linux-x86_64.zip",
+          "sha256": "ea84e5244350396b11b8c61bcf68c8141ae7f4cf6fa43713e707fc3336ec4b00",
+          "size": 640052
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.2/rayala.docker-0.1.2-linux-aarch64.zip",
+          "sha256": "4169f1c0983b65bb6f8235c4be96dcd6c67959ca516932716979d6a5f121fc55",
+          "size": 631887
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.2/rayala.docker-0.1.2-windows-x86_64.zip",
+          "sha256": "9ed1f87de4ea8d14b2ac9e3ce44d31cce736428a58016714706101a79781ed3e",
+          "size": 562017
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.2/rayala.docker-0.1.2-windows-aarch64.zip",
+          "sha256": "6104086b8cf39f61ae8c23906759259d663ec600b247f4262aecdd3b5893d355",
+          "size": 483433
+        }
+      }
+    },
     {
       "version": "0.1.1",
       "engines": "^0.1.26",

@@ -8,16 +8,31 @@
     "formatters"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.prettier-0.1.1/icon.png",
-    "sha256": "5ae00317908f2b113068662541780b3cc03f955d63d563b4e5b653bdc9147555",
-    "size": 16821
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.prettier-0.1.2/icon.png",
+    "sha256": "b8a151be2b1a09548230c7fef1a94ef5380b60c0da7c4d4b577a04abcce5c098",
+    "size": 7842
   },
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.prettier-0.1.1/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.prettier-0.1.2/README.md",
     "sha256": "cd13d846b8388d75502dffc3966f5ce0fc62c9c51e35ec64de180ebe036d633d",
     "size": 918
   },
   "versions": [
+    {
+      "version": "0.1.2",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process"
+      ],
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.prettier-0.1.2/rayala.prettier-0.1.2.zip",
+          "sha256": "abae116b4d1ebdbe8df09ccc729e25e290f4e6595ae417e87e1977eb9db82e21",
+          "size": 8761
+        }
+      }
+    },
     {
       "version": "0.1.1",
       "engines": "^0.1.26",

@@ -8,24 +8,65 @@
     "tools"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.1/icon.png",
-    "sha256": "3536ff7123bf6c55bbbfdc96d299b24474e1001e9f18db974b094ef9fd61ea52",
-    "size": 17373
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.2/icon.png",
+    "sha256": "11f8298411769a8fa675793ba4974ccd77bff129680567c768cf04c34885548f",
+    "size": 8900
   },
   "screenshots": [
     {
-      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.1/screenshot-response.png",
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.2/screenshot-response.png",
       "sha256": "7b74f606cb9cc00896fe5f85df64a4b0bf7223fb4be9bbff651706f1ff34f10f",
       "size": 557640,
       "caption": "A request sent from an .http file: the answer laid out in a buffer, its headers in the Output panel"
     }
   ],
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.1/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.2/README.md",
     "sha256": "d472a87711858540130601d756d2ab6a8c17b02d33b1116f5c57121fc9b0347b",
     "size": 1966
   },
   "versions": [
+    {
+      "version": "0.1.2",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process",
+        "network"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.2/rayala.http-0.1.2-macos-aarch64.zip",
+          "sha256": "dddfbf9853ca77e085509a492f895ed345466624384a6381f31b9371a3099fb2",
+          "size": 1235019
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.2/rayala.http-0.1.2-macos-x86_64.zip",
+          "sha256": "843ae280c4c4c575e68ddaf28d1d6c9f67f7fade6228535a2451e23783ff0402",
+          "size": 1317948
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.2/rayala.http-0.1.2-linux-x86_64.zip",
+          "sha256": "fd7f6b91d506af2137bb914905644c865dfbaa4b86ada2eb13444707ac972b67",
+          "size": 1390016
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.2/rayala.http-0.1.2-linux-aarch64.zip",
+          "sha256": "23c30127a8b4f39c5af8030fc699839922bd68e4dcce1f4e7233ddaa6ea57ff9",
+          "size": 1352864
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.2/rayala.http-0.1.2-windows-x86_64.zip",
+          "sha256": "e6dc85e12f0c7b7c990a0d337c138fd3018b9fb95fd3755cff62ae92487c6a0c",
+          "size": 1219764
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.http-0.1.2/rayala.http-0.1.2-windows-aarch64.zip",
+          "sha256": "3dc8fb4a5f1ef2d29911bd675fdf0d22870e405e712ec9dda7ec8c767cb33d66",
+          "size": 1121417
+        }
+      }
+    },
     {
       "version": "0.1.1",
       "engines": "^0.1.26",

@@ -9,24 +9,65 @@
     "agent"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.0/icon.png",
-    "sha256": "1e512813573b846e6ff3a6c92f74c17bf1aede6b51166ce0c1bef1249e99d8b1",
-    "size": 12067
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.1/icon.png",
+    "sha256": "06c883960590bf6ac47dab0ed5cf9967415a6ffbd47d5259a2a92674dcc8dd5a",
+    "size": 12004
   },
   "screenshots": [
     {
-      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.0/screenshot-table.png",
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.1/screenshot-table.png",
       "sha256": "c0aaca5fdc2fd1994cabd5788408ee305cb7925e9e97f15e79d22a67a98dc189",
       "size": 333455,
       "caption": "A PostgreSQL database's tables and columns; a table's rows in a query sheet"
     }
   ],
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.0/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.1/README.md",
     "sha256": "141ae02c2b63aa518ee73a2e2a1b6aeb0289805407543eb05d087013d5bb9d32",
     "size": 2597
   },
   "versions": [
+    {
+      "version": "0.1.1",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process",
+        "network"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.1/rayala.sql-0.1.1-macos-aarch64.zip",
+          "sha256": "76e6ceb6db16837478021adcd599faa56733c9ccad381e63587dd75885c62fda",
+          "size": 1446471
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.1/rayala.sql-0.1.1-macos-x86_64.zip",
+          "sha256": "cc0c6af75deb047b1ae19b90db68dfb28ece7f4a2d46a2935126154cf13adf5d",
+          "size": 1540642
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.1/rayala.sql-0.1.1-linux-x86_64.zip",
+          "sha256": "da40b2004b8cc8abb9eab2f85bd0fc3640e1b83a79dc2f82351730533a87dd3e",
+          "size": 1615067
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.1/rayala.sql-0.1.1-linux-aarch64.zip",
+          "sha256": "1334ffafed6018523970448016c42c66bc51f9e00b75a27304f4d6a767011399",
+          "size": 1574810
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.1/rayala.sql-0.1.1-windows-x86_64.zip",
+          "sha256": "4cd0bf8a8e246c053a3cc687ab944dee0fbb13d44125cfbd1cd6d8ab14639cdc",
+          "size": 1473520
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sql-0.1.1/rayala.sql-0.1.1-windows-aarch64.zip",
+          "sha256": "9aa62bd909d801e32d7f9aa4342af276801adc2e157856b5de792d8ef54f0ba9",
+          "size": 1358536
+        }
+      }
+    },
     {
       "version": "0.1.0",
       "engines": "^0.1.26",
