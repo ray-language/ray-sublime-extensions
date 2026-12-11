@@ -8,16 +8,56 @@
     "tools"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.0/icon.png",
-    "sha256": "1e512813573b846e6ff3a6c92f74c17bf1aede6b51166ce0c1bef1249e99d8b1",
-    "size": 12067
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.1/icon.png",
+    "sha256": "af46344e9543d8c8b18f1d6e2b2a4d49abb8f691c0dcf8417cb482c9374c5807",
+    "size": 19106
   },
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.0/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.1/README.md",
     "sha256": "e02b314891f5966e96bed3c1ab58ecd5d5cbee9f60eb9b09d988671a32c77ca9",
     "size": 1960
   },
   "versions": [
+    {
+      "version": "0.1.1",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.1/rayala.spell-0.1.1-macos-aarch64.zip",
+          "sha256": "c4e07a52049fc1ac337523f8cebc634ccc891fa326e704e21fef59c239f07eac",
+          "size": 447655
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.1/rayala.spell-0.1.1-macos-x86_64.zip",
+          "sha256": "797f4092b7da700157a78525d9b341975652e75829ea89a496649a841308a854",
+          "size": 469266
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.1/rayala.spell-0.1.1-linux-x86_64.zip",
+          "sha256": "70f0e30f4b208776fd2db3648d2043889373ce1b3ce8cac9517961cd6ed69ca8",
+          "size": 503200
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.1/rayala.spell-0.1.1-linux-aarch64.zip",
+          "sha256": "bf0a681562f562a2d3583833b815efe0375ca97b361dee6b249654d50358cceb",
+          "size": 501920
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.1/rayala.spell-0.1.1-windows-x86_64.zip",
+          "sha256": "bd669967bf30d8724893496a7cafbe0b4c5a1c4f77d7d5881d0ea7a6db2bf4fc",
+          "size": 391346
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.spell-0.1.1/rayala.spell-0.1.1-windows-aarch64.zip",
+          "sha256": "75d552d70e7f832ba6227fb75cff8318af12e9bce2a8ed4d31b1fba08150bd77",
+          "size": 332374
+        }
+      }
+    },
     {
       "version": "0.1.0",
       "engines": "^0.1.26",
