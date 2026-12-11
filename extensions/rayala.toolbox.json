@@ -8,24 +8,64 @@
     "tools"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.1/icon.png",
-    "sha256": "64ae74f2939a3e9e4316234992fa928a139b623e6620cf551f3ebb2bf89220c7",
-    "size": 17091
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.2/icon.png",
+    "sha256": "4815388243303ea80c91dae7353ef335f638d34aec1c50c0ede2deac9b8411af",
+    "size": 8625
   },
   "screenshots": [
     {
-      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.1/screenshot-color.png",
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.2/screenshot-color.png",
       "sha256": "fd1977bfec47d5d16cfc20223abb86e78a7893ffc225b1cd9caa0888d8877208",
       "size": 334532,
       "caption": "A color on hover: its sample, and the same color written as hex, rgb() and hsl()"
     }
   ],
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.1/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.2/README.md",
     "sha256": "3aeab210bbf262d1913bc9c26ed464e40d3e1bb3e8f410e099ab7dcd9f9f8f03",
     "size": 2169
   },
   "versions": [
+    {
+      "version": "0.1.2",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.2/rayala.toolbox-0.1.2-macos-aarch64.zip",
+          "sha256": "3d182ff88864704b4cd4dc0b69bcb7136a79d429f7f8a00f2d007df7d0f80e6a",
+          "size": 423995
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.2/rayala.toolbox-0.1.2-macos-x86_64.zip",
+          "sha256": "ce236a704ba722ed571f62ef6c134ea2661123e318e5fca9904247fb7039caa9",
+          "size": 444169
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.2/rayala.toolbox-0.1.2-linux-x86_64.zip",
+          "sha256": "66f98a6a7bc7c4f94744ea30c9bfda477aa6ca97542ff08b1f7beceae5419722",
+          "size": 481414
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.2/rayala.toolbox-0.1.2-linux-aarch64.zip",
+          "sha256": "34b0aaae9dc14259c206dff455a72044c52fcd8d8e110dc36e244ddfe562d5b3",
+          "size": 478817
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.2/rayala.toolbox-0.1.2-windows-x86_64.zip",
+          "sha256": "bc1dadf1bba383f165565212a09dec2cf995813031aec16c572f37376f929c99",
+          "size": 364977
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.2/rayala.toolbox-0.1.2-windows-aarch64.zip",
+          "sha256": "edd24f4f55dc1fc5bd4aa74acb87746f209cda2d4901ad10e70767d71f2f9926",
+          "size": 305579
+        }
+      }
+    },
     {
       "version": "0.1.1",
       "engines": "^0.1.26",

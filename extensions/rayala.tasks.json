@@ -8,24 +8,65 @@
     "tools"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.tasks-0.1.1/icon.png",
-    "sha256": "c06b152d2115841ff6051dc6114b19eea9d8b354a6604b2f369cbfdd8e6683fc",
-    "size": 17463
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.tasks-0.1.2/icon.png",
+    "sha256": "0d1fcc735371a3b57416677620f3691d35318f456a73e136176a3a55e969fe1e",
+    "size": 9262
   },
   "screenshots": [
     {
-      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.tasks-0.1.1/screenshot-run.png",
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.tasks-0.1.2/screenshot-run.png",
       "sha256": "ed938048dd707783a8752a5ad5546194a3c5db5bf4c18fcf7b44ddd6f84015e5",
       "size": 386719,
       "caption": "The Makefile's targets in a panel; one run, its lines in the Output panel"
     }
   ],
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.tasks-0.1.1/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.tasks-0.1.2/README.md",
     "sha256": "e7b36bd24f66b216166f2bc4f07edd4230e3f7e90501a89c09e43e041b84538e",
     "size": 1521
   },
   "versions": [
+    {
+      "version": "0.1.2",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process",
+        "files"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.tasks-0.1.2/rayala.tasks-0.1.2-macos-aarch64.zip",
+          "sha256": "62910ac597a5e3daed0fec2ddb48ebe9e58db0fc30631bbef7875e4aeddc6942",
+          "size": 519443
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.tasks-0.1.2/rayala.tasks-0.1.2-macos-x86_64.zip",
+          "sha256": "3f3b3d3892fd771ef3766440397ead632c15e9f4e3168e70be456bb953844a85",
+          "size": 548118
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.tasks-0.1.2/rayala.tasks-0.1.2-linux-x86_64.zip",
+          "sha256": "521ff7224ec10b4d61205612db61a53dbf18c2494f7623fb25170c965283eae6",
+          "size": 598303
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.tasks-0.1.2/rayala.tasks-0.1.2-linux-aarch64.zip",
+          "sha256": "5b2e373c0168c902edfc884473ba11326e9df661a245d3dfdd323011addaa160",
+          "size": 593502
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.tasks-0.1.2/rayala.tasks-0.1.2-windows-x86_64.zip",
+          "sha256": "778347f74db6d1221087ee77f3a8fe6f794b64f66ce5d2ecfdd04ae1c5cec46b",
+          "size": 511810
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.tasks-0.1.2/rayala.tasks-0.1.2-windows-aarch64.zip",
+          "sha256": "cc3288c77c99b52a348c0411b3ab30536b3e7888bddd579c43c6d0d196c5e59d",
+          "size": 438624
+        }
+      }
+    },
     {
       "version": "0.1.1",
       "engines": "^0.1.26",

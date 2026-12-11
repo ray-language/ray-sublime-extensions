@@ -8,24 +8,65 @@
     "tools"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.1/icon.png",
-    "sha256": "5c67150e5eb5bcaa74500ff13fd37f70680a36a319931e7cd253f345167d801b",
-    "size": 16353
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.2/icon.png",
+    "sha256": "858b3c78e6304f7e6b29c517f822a8e8cdf333c84fb3d06aa44fc729e3d8fb77",
+    "size": 6501
   },
   "screenshots": [
     {
-      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.1/screenshot-table.png",
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.2/screenshot-table.png",
       "sha256": "6f96df30e361c3cc7ab06cfd0668bb6a7b9ca342b1d34ea5651efad5a6eda834",
       "size": 369101,
       "caption": "A CSV file opened as a table beside its text"
     }
   ],
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.1/README.md",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.2/README.md",
     "sha256": "f5489ca012270011adf1c4b5563bd6df20ef5594be9d98563c87d7b3c381898b",
     "size": 1854
   },
   "versions": [
+    {
+      "version": "0.1.2",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process",
+        "files"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.2/rayala.csv-0.1.2-macos-aarch64.zip",
+          "sha256": "52405e6b5bff97d8691fd28dda699a572aa58b20e85b0455984b01940f6e88e6",
+          "size": 450635
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.2/rayala.csv-0.1.2-macos-x86_64.zip",
+          "sha256": "f0a929b5123999dd5f3a666b39773941c9e01db488171901e9ad92ff5997fc75",
+          "size": 472418
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.2/rayala.csv-0.1.2-linux-x86_64.zip",
+          "sha256": "49c8fe43c31b8f060c9f2f0f9045d23e4719dad4a6405a9a067d46d5246b943e",
+          "size": 507892
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.2/rayala.csv-0.1.2-linux-aarch64.zip",
+          "sha256": "6326e58539db5e5e994d9d2d0c87b13f80b1dc3f68aa1961b9b3f6135b9be664",
+          "size": 507940
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.2/rayala.csv-0.1.2-windows-x86_64.zip",
+          "sha256": "a5d7c384220f754eb08e1526687f686638d107dc27af69aaaea70333bfcecd79",
+          "size": 395259
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.2/rayala.csv-0.1.2-windows-aarch64.zip",
+          "sha256": "689f15b169a6824b60a30656349da1e0cdd645e6016b4e9d33102eb26b814abd",
+          "size": 336071
+        }
+      }
+    },
     {
       "version": "0.1.1",
       "engines": "^0.1.26",
