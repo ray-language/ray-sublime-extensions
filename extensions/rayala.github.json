@@ -13,6 +13,14 @@
     "sha256": "6b8e51e8ccf5cca4fae08df5dd2af79e0b3e963b61b0f7755ad13796784e6df0",
     "size": 19527
   },
+  "screenshots": [
+    {
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.1.1/screenshot-pull-request.png",
+      "sha256": "9dd332e1d621324f7f37aee32a001a13b37774ac524f8ce0c9ca51cc46f2c4d7",
+      "size": 636360,
+      "caption": "A pull request with its checks, and the repository's checks in the sidebar"
+    }
+  ],
   "readme": {
     "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.1.1/README.md",
     "sha256": "6814a0ee2a592228cb9cceae2d9768c04cb645462b1e7aba6126acea81fa80b7",
