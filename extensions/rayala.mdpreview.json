@@ -12,6 +12,14 @@
     "sha256": "89ac45ea60eda9a40dbb6fdee8629674e26188c39c6aab0b1481ccc67466f24d",
     "size": 19278
   },
+  "screenshots": [
+    {
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.1/screenshot-preview.png",
+      "sha256": "388f4547ba0945d134c5c105d3549ab35d8ad537d0a5d31eb131e8b2d54e9893",
+      "size": 267813,
+      "caption": "A Mermaid diagram, a formula and a table, drawn in the preview"
+    }
+  ],
   "readme": {
     "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.1/README.md",
     "sha256": "4f7676d63b358ec9955d3c7580a95e0c5921137b2bce115740dc6681487ed7ae",

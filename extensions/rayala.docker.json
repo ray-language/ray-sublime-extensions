@@ -12,6 +12,14 @@
     "sha256": "a6c8570d8ce20cc2aa7611023be11c0cf15a3646f4c093bab13a20309373cfb2",
     "size": 15876
   },
+  "screenshots": [
+    {
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.1/screenshot-panel.png",
+      "sha256": "3b772a8fb81dd6fa50e56bafee4b02309164a5ad0688043a84da04939248a5f7",
+      "size": 353205,
+      "caption": "The containers and images in a panel, beside the compose file"
+    }
+  ],
   "readme": {
     "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.1/README.md",
     "sha256": "4767762ae3c202f030fd647d77a270fd37e0f1d971e94a017b348d35a84c1faa",

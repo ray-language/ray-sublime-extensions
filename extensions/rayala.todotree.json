@@ -13,6 +13,14 @@
     "sha256": "af2b6b68bfc85e8596e76ee4eb6e2948a2cdfded324d4519046ee7e87eec3e89",
     "size": 17202
   },
+  "screenshots": [
+    {
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.1/screenshot-notes.png",
+      "sha256": "3bb53a881c25b258b5111ac355eea2ccdd34c89514c002a2d3afa43b9fab4949",
+      "size": 377202,
+      "caption": "The project's TODO, FIXME and HACK notes, by file"
+    }
+  ],
   "readme": {
     "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.1/README.md",
     "sha256": "106c581e26e4a37db35fab108125fde8585ad3b83bc33776676bad78b814df46",

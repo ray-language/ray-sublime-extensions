@@ -12,6 +12,14 @@
     "sha256": "5c67150e5eb5bcaa74500ff13fd37f70680a36a319931e7cd253f345167d801b",
     "size": 16353
   },
+  "screenshots": [
+    {
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.1/screenshot-table.png",
+      "sha256": "6f96df30e361c3cc7ab06cfd0668bb6a7b9ca342b1d34ea5651efad5a6eda834",
+      "size": 369101,
+      "caption": "A CSV file opened as a table beside its text"
+    }
+  ],
   "readme": {
     "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.csv-0.1.1/README.md",
     "sha256": "f5489ca012270011adf1c4b5563bd6df20ef5594be9d98563c87d7b3c381898b",
