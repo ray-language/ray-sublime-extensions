@@ -1,12 +1,103 @@
 {
-  "generated": "2026-12-10T19:49:46Z",
+  "generated": "2026-12-11T03:44:38Z",
   "extensions": {
+    "rayala.black": {
+      "downloads": 1,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/11"
+    },
+    "rayala.csv": {
+      "downloads": 0,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/12"
+    },
+    "rayala.docker": {
+      "downloads": 0,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/13"
+    },
+    "rayala.github": {
+      "downloads": 6,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/14"
+    },
     "rayala.hello": {
       "downloads": 32,
       "stars": 0,
       "up": 0,
       "down": 0,
       "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/4"
+    },
+    "rayala.http": {
+      "downloads": 0,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/15"
+    },
+    "rayala.jsontree": {
+      "downloads": 0,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/16"
+    },
+    "rayala.lint": {
+      "downloads": 0,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/17"
+    },
+    "rayala.mdpreview": {
+      "downloads": 0,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/18"
+    },
+    "rayala.prettier": {
+      "downloads": 1,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/19"
+    },
+    "rayala.raylang": {
+      "downloads": 6,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/20"
+    },
+    "rayala.redis": {
+      "downloads": 6,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/21"
+    },
+    "rayala.spell": {
+      "downloads": 0,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/22"
+    },
+    "rayala.sql": {
+      "downloads": 0,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/23"
     },
     "rayala.sqlite": {
       "downloads": 60,
@@ -15,12 +106,33 @@
       "down": 0,
       "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/7"
     },
+    "rayala.tasks": {
+      "downloads": 6,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/24"
+    },
     "rayala.todos": {
       "downloads": 29,
       "stars": 0,
       "up": 0,
       "down": 0,
       "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/5"
+    },
+    "rayala.todotree": {
+      "downloads": 6,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/25"
+    },
+    "rayala.toolbox": {
+      "downloads": 0,
+      "stars": 0,
+      "up": 0,
+      "down": 0,
+      "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/26"
     }
   }
 }
