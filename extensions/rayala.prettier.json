@@ -1,0 +1,32 @@
+{
+  "id": "rayala.prettier",
+  "name": "Prettier",
+  "description": "Formats JavaScript, TypeScript, CSS, HTML, JSON, YAML, Markdown and GraphQL with Prettier, the project's own when it has one.",
+  "publisher": "rayala",
+  "homepage": "https://github.com/ray-language/ray-sublime-official-extensions/tree/main/rayala.prettier",
+  "categories": [
+    "formatters"
+  ],
+  "readme": {
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.prettier-0.1.0/README.md",
+    "sha256": "cd13d846b8388d75502dffc3966f5ce0fc62c9c51e35ec64de180ebe036d633d",
+    "size": 918
+  },
+  "versions": [
+    {
+      "version": "0.1.0",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process"
+      ],
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.prettier-0.1.0/rayala.prettier-0.1.0.zip",
+          "sha256": "cd6bbc1822bdfd979309e664efb30b7039a41a4cf0b370cca26354c0de824dbb",
+          "size": 1129
+        }
+      }
+    }
+  ]
+}

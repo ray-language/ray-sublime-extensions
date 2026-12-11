@@ -1,0 +1,63 @@
+{
+  "id": "rayala.mdpreview",
+  "name": "Markdown Preview+",
+  "description": "A Markdown file drawn beside its text as you type, with Mermaid diagrams and KaTeX formulas. The engines are not in the editor: each is downloaded once, when a document first needs it, and checked.",
+  "publisher": "rayala",
+  "homepage": "https://github.com/ray-language/ray-sublime-official-extensions/tree/main/rayala.mdpreview",
+  "categories": [
+    "tools"
+  ],
+  "icon": {
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.0/icon.png",
+    "sha256": "1e512813573b846e6ff3a6c92f74c17bf1aede6b51166ce0c1bef1249e99d8b1",
+    "size": 12067
+  },
+  "readme": {
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.0/README.md",
+    "sha256": "4f7676d63b358ec9955d3c7580a95e0c5921137b2bce115740dc6681487ed7ae",
+    "size": 3007
+  },
+  "versions": [
+    {
+      "version": "0.1.0",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process",
+        "network:cdn.jsdelivr.net"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.0/rayala.mdpreview-0.1.0-macos-aarch64.zip",
+          "sha256": "df36b3f49c42c421eb8e60709fe8dc9659238ec777be2c4befa1b859b1b39dcb",
+          "size": 1255988
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.0/rayala.mdpreview-0.1.0-macos-x86_64.zip",
+          "sha256": "8fc11a19f013a807c4a3f6f4dd66cb7a21459f237480fed49c98ca041c60083a",
+          "size": 1336452
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.0/rayala.mdpreview-0.1.0-linux-x86_64.zip",
+          "sha256": "57a413e7b563de90ba3e403d7d2679db10011926028ee79192fd6420e4520530",
+          "size": 1422125
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.0/rayala.mdpreview-0.1.0-linux-aarch64.zip",
+          "sha256": "92e44f014be12ba71f0e5dfef260ae8e79b777c2131908ed08ae3e4e630e063c",
+          "size": 1383934
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.0/rayala.mdpreview-0.1.0-windows-x86_64.zip",
+          "sha256": "a6c2f465f8671fe90370e3fc9dff476b8d3639a920ead0e9cf04f570ce887df8",
+          "size": 1257383
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.mdpreview-0.1.0/rayala.mdpreview-0.1.0-windows-aarch64.zip",
+          "sha256": "19f411e9a9280b58ad4e07b0090cf6938f684e498db5f53fa9f23daa8d32b6cf",
+          "size": 1155193
+        }
+      }
+    }
+  ]
+}

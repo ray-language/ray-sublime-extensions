@@ -1,0 +1,62 @@
+{
+  "id": "rayala.toolbox",
+  "name": "Color & Regex Tools",
+  "description": "A color under the pointer shown and written as hex, rgb() and hsl(), and converted at the caret; a panel where a regular expression is tried against the selection or the file, its matches marked in the editor.",
+  "publisher": "rayala",
+  "homepage": "https://github.com/ray-language/ray-sublime-official-extensions/tree/main/rayala.toolbox",
+  "categories": [
+    "tools"
+  ],
+  "icon": {
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.0/icon.png",
+    "sha256": "1e512813573b846e6ff3a6c92f74c17bf1aede6b51166ce0c1bef1249e99d8b1",
+    "size": 12067
+  },
+  "readme": {
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.0/README.md",
+    "sha256": "3aeab210bbf262d1913bc9c26ed464e40d3e1bb3e8f410e099ab7dcd9f9f8f03",
+    "size": 2169
+  },
+  "versions": [
+    {
+      "version": "0.1.0",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.0/rayala.toolbox-0.1.0-macos-aarch64.zip",
+          "sha256": "f07a94e0427c922313d40a1ae9e8db1d597e6b8e9cfd2dda2b798854387707ca",
+          "size": 427446
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.0/rayala.toolbox-0.1.0-macos-x86_64.zip",
+          "sha256": "a8791f3e8c1443c487829668ee13dcd14355a72445794c8fac773f8cb4366582",
+          "size": 448450
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.0/rayala.toolbox-0.1.0-linux-x86_64.zip",
+          "sha256": "bd88db39afe814afd1842e200b3f22b727f13d38f8463dfcbafb0ebfa5de6427",
+          "size": 484712
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.0/rayala.toolbox-0.1.0-linux-aarch64.zip",
+          "sha256": "77a5b0e80db6baff6eeca45a662301bae9d45a275c1f54b3e3a7ab8b1d400b29",
+          "size": 482236
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.0/rayala.toolbox-0.1.0-windows-x86_64.zip",
+          "sha256": "5c58e2908a33d1b5ec275ee57418083def8e6c4e2c9b648de941666d5a95eb48",
+          "size": 368387
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.0/rayala.toolbox-0.1.0-windows-aarch64.zip",
+          "sha256": "14464926a73d2d5f42ae2806d32652713e6371410d6249a2cd820f40145f6acf",
+          "size": 308987
+        }
+      }
+    }
+  ]
+}

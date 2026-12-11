@@ -1,0 +1,64 @@
+{
+  "id": "rayala.raylang",
+  "name": "raylang Toolkit",
+  "description": "What the raylang language server does not do: the project's tests in a panel, run one, a file's or all of them, failures where they happened; the index's packages added and removed; the standard library's documentation in a sheet.",
+  "publisher": "rayala",
+  "homepage": "https://github.com/ray-language/ray-sublime-official-extensions/tree/main/rayala.raylang",
+  "categories": [
+    "languages",
+    "tools"
+  ],
+  "icon": {
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.raylang-0.1.0/icon.png",
+    "sha256": "1e512813573b846e6ff3a6c92f74c17bf1aede6b51166ce0c1bef1249e99d8b1",
+    "size": 12067
+  },
+  "readme": {
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.raylang-0.1.0/README.md",
+    "sha256": "12158e4d985e4c4360018788356e946e91ea8c7cbbe9fa6cdf235555c88a97ed",
+    "size": 2421
+  },
+  "versions": [
+    {
+      "version": "0.1.0",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process",
+        "files"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.raylang-0.1.0/rayala.raylang-0.1.0-macos-aarch64.zip",
+          "sha256": "7d120e842726b6bd680dc979245375ddc951b114ba5682a9750426b8c9f91bab",
+          "size": 585363
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.raylang-0.1.0/rayala.raylang-0.1.0-macos-x86_64.zip",
+          "sha256": "f03104d8dd2e0cf210d60c4265ff0d978bb2a8dc26741128013a652926192cb0",
+          "size": 617001
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.raylang-0.1.0/rayala.raylang-0.1.0-linux-x86_64.zip",
+          "sha256": "35712bf95c3eca1f98e3d11220648de409a628321810a9b5f0a16881bb4e23b2",
+          "size": 668582
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.raylang-0.1.0/rayala.raylang-0.1.0-linux-aarch64.zip",
+          "sha256": "a4f577d36972f74d8081c6d4ff63dced629968a6c1c130af32cb7d6cc95643e6",
+          "size": 662593
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.raylang-0.1.0/rayala.raylang-0.1.0-windows-x86_64.zip",
+          "sha256": "4690bfe386d090d6839cb9fc8e505c15247e141e9c6b5f0c9f6425a568545d1a",
+          "size": 594085
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.raylang-0.1.0/rayala.raylang-0.1.0-windows-aarch64.zip",
+          "sha256": "39d515376a8160426f7cbc38a647ab02a117b48e1c7e1d8aa9e301bfd420e7a4",
+          "size": 507265
+        }
+      }
+    }
+  ]
+}

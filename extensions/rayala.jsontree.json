@@ -1,0 +1,62 @@
+{
+  "id": "rayala.jsontree",
+  "name": "JSON / YAML Explorer",
+  "description": "The JSON or YAML document the caret is in as a tree; a node clicked goes to it. The path of a key (servers[2].host) on hover and, for the caret, in the status bar, to copy.",
+  "publisher": "rayala",
+  "homepage": "https://github.com/ray-language/ray-sublime-official-extensions/tree/main/rayala.jsontree",
+  "categories": [
+    "tools"
+  ],
+  "icon": {
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.0/icon.png",
+    "sha256": "1e512813573b846e6ff3a6c92f74c17bf1aede6b51166ce0c1bef1249e99d8b1",
+    "size": 12067
+  },
+  "readme": {
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.0/README.md",
+    "sha256": "066fb57059f64597b92ae8abb796d6f8d09441200479dec3f29ee496c3db53e2",
+    "size": 1987
+  },
+  "versions": [
+    {
+      "version": "0.1.0",
+      "engines": "^0.1.26",
+      "date": "2026-12-11",
+      "permissions": [
+        "process"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.0/rayala.jsontree-0.1.0-macos-aarch64.zip",
+          "sha256": "ff9e39b5cbea4024bcb2d49d63a4c179583577e1b363fea189abb6e2ac6595ce",
+          "size": 467703
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.0/rayala.jsontree-0.1.0-macos-x86_64.zip",
+          "sha256": "2256b94cf7dd817018ed8582dea2befe769ba759c6614a27e4418b0efb896ef9",
+          "size": 491703
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.0/rayala.jsontree-0.1.0-linux-x86_64.zip",
+          "sha256": "99f3e95220d08143ee6db6fcf5beceb30642d5056b4c7b7e5a1da1b2b91b5cb2",
+          "size": 528137
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.0/rayala.jsontree-0.1.0-linux-aarch64.zip",
+          "sha256": "6b567da03988b373303e5733a2088148e986af4953e5500de8a5b6b26aec7399",
+          "size": 526689
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.0/rayala.jsontree-0.1.0-windows-x86_64.zip",
+          "sha256": "39dda986a0c467992eb0908c1315c4a626bea1be8b2c9b54a45b8ac981922c6f",
+          "size": 420380
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.jsontree-0.1.0/rayala.jsontree-0.1.0-windows-aarch64.zip",
+          "sha256": "1ca3fe70690c07d4f5138a59fd49688a72f96cffa2f0d6c72a4b47764cfd48e3",
+          "size": 360689
+        }
+      }
+    }
+  ]
+}
