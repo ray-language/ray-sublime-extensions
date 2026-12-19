@@ -1,7 +1,7 @@
 {
   "id": "rayala.github",
   "name": "GitHub",
-  "description": "The open folder's GitHub repository: its pull requests and issues in a panel, each one in a sheet with its comments and checks, the current branch's checks in the status bar, and the same for the agent.",
+  "description": "The open folder's GitHub repository, for the day's small things and a click away from the rest: the current branch's pull request and checks, your pull requests, the reviews asked of you and your issues, links to open or copy, a pull request checked out, a file's or lines' permalink, and the same for the agent.",
   "publisher": "rayala",
   "homepage": "https://github.com/ray-language/ray-sublime-official-extensions/tree/main/rayala.github",
   "categories": [
@@ -9,24 +9,66 @@
     "agent"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.1.2/icon.png",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.2.0/icon.png",
     "sha256": "0376054438e3541d5c4f672a7170212c0e76015cebbeb3c56b4f24555fc7b3b9",
     "size": 10933
   },
   "screenshots": [
     {
-      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.1.2/screenshot-pull-request.png",
-      "sha256": "9dd332e1d621324f7f37aee32a001a13b37774ac524f8ce0c9ca51cc46f2c4d7",
-      "size": 636360,
-      "caption": "A pull request with its checks, and the repository's checks in the sidebar"
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.2.0/screenshot-panel.png",
+      "sha256": "a25e689a5613599e66ec80fd13e05ff611d3f2d34afcf043fcba14c1f9bbd8dc",
+      "size": 558310,
+      "caption": "The GitHub column: the branch's pull request and checks, yours, and the open pull requests and issues"
     }
   ],
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.1.2/README.md",
-    "sha256": "6814a0ee2a592228cb9cceae2d9768c04cb645462b1e7aba6126acea81fa80b7",
-    "size": 2147
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.2.0/README.md",
+    "sha256": "9a9fd65cfaed04b4f73bd3b6312250e48531540488a539d7cdce63e2a2bc1d0a",
+    "size": 4061
   },
   "versions": [
+    {
+      "version": "0.2.0",
+      "engines": "^0.1.34",
+      "date": "2026-12-19",
+      "permissions": [
+        "process",
+        "network",
+        "files"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.2.0/rayala.github-0.2.0-macos-aarch64.zip",
+          "sha256": "1b9b03d4e83ef19ed2cb4a22486ac711d3d8cb83adb23b15f61529dcfdbed327",
+          "size": 1408651
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.2.0/rayala.github-0.2.0-macos-x86_64.zip",
+          "sha256": "5ead44316e4a0f919cfa357d2538017df92778214e5b17466acb230c34c764ad",
+          "size": 1500874
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.2.0/rayala.github-0.2.0-linux-x86_64.zip",
+          "sha256": "f43235ade051fda4664e146f2a676131a3224e3e9b6223a5cb4899ce2bdb7e1a",
+          "size": 1590041
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.2.0/rayala.github-0.2.0-linux-aarch64.zip",
+          "sha256": "6100c5e22aeb2cee21c8b2db498fcc19ad3b7143b74cde47e2e04791889e4547",
+          "size": 1543283
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.2.0/rayala.github-0.2.0-windows-x86_64.zip",
+          "sha256": "aabb9f3e111b7991b0806e54e6d0cb77c926000f9fe67be995d2c8e3df6af21f",
+          "size": 1458137
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.github-0.2.0/rayala.github-0.2.0-windows-aarch64.zip",
+          "sha256": "68c29f84c491980164b13ce3a2d30710d05de311ad1c2a1440f0c3a6e87cbc72",
+          "size": 1334398
+        }
+      }
+    },
     {
       "version": "0.1.2",
       "engines": "^0.1.26",
