@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T11:57:47Z",
+  "generated": "2026-12-21T18:54:21Z",
   "extensions": {
     "rayala.black": {
       "downloads": 40,
@@ -16,7 +16,7 @@
       "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/12"
     },
     "rayala.docker": {
-      "downloads": 303,
+      "downloads": 304,
       "stars": 0,
       "up": 0,
       "down": 0,
