@@ -2463,32 +2463,64 @@
     },
     {
       "id": "rayala.toolbox",
-      "name": "Color & Regex Tools",
-      "description": "A color under the pointer shown and written as hex, rgb() and hsl(), and converted at the caret; a panel where a regular expression is tried against the selection or the file, its matches marked in the editor.",
+      "name": "Regex Tools",
+      "description": "A panel where a regular expression is tried against the selection or the file, as you type, its matches listed with their groups and marked in the editor.",
       "publisher": "rayala",
       "homepage": "https://github.com/ray-language/ray-sublime-official-extensions/tree/main/rayala.toolbox",
       "categories": [
         "tools"
       ],
       "icon": {
-        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.2/icon.png",
+        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.2.0/icon.png",
         "sha256": "4815388243303ea80c91dae7353ef335f638d34aec1c50c0ede2deac9b8411af",
         "size": 8625
       },
-      "screenshots": [
-        {
-          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.2/screenshot-color.png",
-          "sha256": "fd1977bfec47d5d16cfc20223abb86e78a7893ffc225b1cd9caa0888d8877208",
-          "size": 334532,
-          "caption": "A color on hover: its sample, and the same color written as hex, rgb() and hsl()"
-        }
-      ],
       "readme": {
-        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.1.2/README.md",
-        "sha256": "3aeab210bbf262d1913bc9c26ed464e40d3e1bb3e8f410e099ab7dcd9f9f8f03",
-        "size": 2169
+        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.2.0/README.md",
+        "sha256": "9710f4ac9c376f2b5305c2e19748b50d549570dacb718eb528428dad6d11f57b",
+        "size": 1513
       },
       "versions": [
+        {
+          "version": "0.2.0",
+          "engines": "^0.1.35",
+          "date": "2026-12-21",
+          "permissions": [
+            "process"
+          ],
+          "artifacts": {
+            "macos-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.2.0/rayala.toolbox-0.2.0-macos-aarch64.zip",
+              "sha256": "0694ee6f2153902f98dddef40e4f819cb4ce0fe90e4f089ff44b9df5d10be5c1",
+              "size": 398386
+            },
+            "macos-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.2.0/rayala.toolbox-0.2.0-macos-x86_64.zip",
+              "sha256": "dbffc0be483c5f7a39d6c6b671535d59ce31b3292a5c9fe038a43f388c409a2e",
+              "size": 415604
+            },
+            "linux-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.2.0/rayala.toolbox-0.2.0-linux-x86_64.zip",
+              "sha256": "71061654c96b9a592356a643201c935bfc9fab468e14b6fdfa242cfeab654160",
+              "size": 452082
+            },
+            "linux-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.2.0/rayala.toolbox-0.2.0-linux-aarch64.zip",
+              "sha256": "096c42e65ff3922b04f209ea0f813c53cf0c963adeccd374e7fa8cac7e8b5bf4",
+              "size": 451354
+            },
+            "windows-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.2.0/rayala.toolbox-0.2.0-windows-x86_64.zip",
+              "sha256": "6087680b6754b515ece020eaf5fc1209f6101787e03e84528fc37129471038b4",
+              "size": 332565
+            },
+            "windows-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.toolbox-0.2.0/rayala.toolbox-0.2.0-windows-aarch64.zip",
+              "sha256": "1a9025c27c7b6f8342a1031f33778937dde955bde625c403a10f31a38800ab4a",
+              "size": 273701
+            }
+          }
+        },
         {
           "version": "0.1.2",
           "engines": "^0.1.26",
