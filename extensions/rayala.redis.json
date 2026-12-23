@@ -9,24 +9,65 @@
     "agent"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.3/icon.png",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/icon.png",
     "sha256": "f1c3909fe0f6bfa0800447619bd193bf48e6ee24c4a7e16e4b8255c0dbc07005",
     "size": 10356
   },
   "screenshots": [
     {
-      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.3/screenshot-keys.png",
+      "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/screenshot-keys.png",
       "sha256": "0e5d1110db137860db0e9d3b33dacf40b4a37a6abbd6fddb0519505ede1de396",
       "size": 184238,
       "caption": "The keys grouped by prefix; a hash opened as rows"
     }
   ],
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.3/README.md",
-    "sha256": "972ded009100da6228fb0e58cdcdd5823603eb06428b1aa3167030051d22c049",
-    "size": 2735
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/README.md",
+    "sha256": "6cbad01ac22626c62608f426c0dfd04fe9b180ce6e3a4e3b4b518c30fc87ddd3",
+    "size": 2778
   },
   "versions": [
+    {
+      "version": "0.1.4",
+      "engines": "^0.1.38",
+      "date": "2026-12-23",
+      "permissions": [
+        "process",
+        "network"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/rayala.redis-0.1.4-macos-aarch64.zip",
+          "sha256": "ccd5bda5493e7802bc1eeff1385b0b4bd620de58a68ebdc5a5e51d91791b5f77",
+          "size": 675945
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/rayala.redis-0.1.4-macos-x86_64.zip",
+          "sha256": "6ea908bbc2772f7a362722148a14a254215a0dc22b7c3632d35ee3efc729aa3e",
+          "size": 707761
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/rayala.redis-0.1.4-linux-x86_64.zip",
+          "sha256": "8cf51c2039e7bd54b743c29c1089d68140a5acdc547a335cb078a854510ce724",
+          "size": 745507
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/rayala.redis-0.1.4-linux-aarch64.zip",
+          "sha256": "4ea3b544e8f9091fb6458d8590d7a0e948581b0f7c4257e6df7f2d199c4b9a29",
+          "size": 740035
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/rayala.redis-0.1.4-windows-x86_64.zip",
+          "sha256": "b6da0604b8696c04cd029ca2181dd9724e12566052cf61618c10c587dff7f123",
+          "size": 633062
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/rayala.redis-0.1.4-windows-aarch64.zip",
+          "sha256": "12adcb2ed8d1ae8f152a1feb22bdee093b798856df9d1c91cf885fbc8912dbc5",
+          "size": 551811
+        }
+      }
+    },
     {
       "version": "0.1.3",
       "engines": "^0.1.26",

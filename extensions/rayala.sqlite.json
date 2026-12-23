@@ -9,7 +9,7 @@
     "agent"
   ],
   "icon": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.2/icon.png",
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/icon.png",
     "sha256": "d12ac6e1ed7e878df89fa2acc2c0bb302070b2b79ccaf4b7458aa7f8594a2437",
     "size": 12015
   },
@@ -34,11 +34,52 @@
     }
   ],
   "readme": {
-    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.2/README.md",
-    "sha256": "a1b3cda8f179c88592d92299a12154d03bb757179e6d72b9ad225d19ce06c639",
-    "size": 1722
+    "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/README.md",
+    "sha256": "1650bd4f4194e3f5ca49a055c3d550d14a0155f2dd42170af0bbd491e16ed4d5",
+    "size": 1735
   },
   "versions": [
+    {
+      "version": "0.1.3",
+      "engines": "^0.1.38",
+      "date": "2026-12-23",
+      "permissions": [
+        "process",
+        "files"
+      ],
+      "artifacts": {
+        "macos-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/rayala.sqlite-0.1.3-macos-aarch64.zip",
+          "sha256": "05f4f0833d8e3239ef74674a2dc8fd25d84b095e7be6b35877fda3ba8673454a",
+          "size": 1508848
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/rayala.sqlite-0.1.3-macos-x86_64.zip",
+          "sha256": "0b277e29478c0828512fd3024f1a256c97b43bd0a1ee844c215536a7053f322d",
+          "size": 1599558
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/rayala.sqlite-0.1.3-linux-x86_64.zip",
+          "sha256": "35efbc547e19d66057fc0edc5d860302d766fa4634064057a8955ea8df5103d8",
+          "size": 1721584
+        },
+        "linux-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/rayala.sqlite-0.1.3-linux-aarch64.zip",
+          "sha256": "cbf72b6b7376ed2060187a04fc4fa1b244f048a19d93ddf66c0eac5a6db95d51",
+          "size": 1700025
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/rayala.sqlite-0.1.3-windows-x86_64.zip",
+          "sha256": "5f4b466dd06b037ac354e37e35a39f9d8e7348a408b9171af91e32a5c7c954b1",
+          "size": 1481045
+        },
+        "windows-aarch64": {
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/rayala.sqlite-0.1.3-windows-aarch64.zip",
+          "sha256": "3a4259ea6f8d5d31b88a7df3f7debd55732cfce5acc364fb30042df361a7eea2",
+          "size": 1282417
+        }
+      }
+    },
     {
       "version": "0.1.2",
       "engines": "^0.1.0",
