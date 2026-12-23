@@ -230,24 +230,64 @@
         "tools"
       ],
       "icon": {
-        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.3/icon.png",
+        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.4/icon.png",
         "sha256": "343561e49ee882a9af39e1a4ac24db58955486d292b6223329f20b9a1302fa48",
         "size": 7528
       },
       "screenshots": [
         {
-          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.3/screenshot-panel.png",
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.4/screenshot-panel.png",
           "sha256": "b8e50f09f8c0574783c864a9e3f7bed005bcb3937004236500a1d520ea510f03",
           "size": 385268,
           "caption": "The Docker column: a Compose project and its containers, the images, volumes and networks, beside the compose file"
         }
       ],
       "readme": {
-        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.3/README.md",
+        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.4/README.md",
         "sha256": "30f06d004ab34c3261151dea5e01dfeacff3906c2ad266267e2994962f38f497",
         "size": 3765
       },
       "versions": [
+        {
+          "version": "0.1.4",
+          "engines": "^0.1.34",
+          "date": "2026-12-23",
+          "permissions": [
+            "process"
+          ],
+          "artifacts": {
+            "macos-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.4/rayala.docker-0.1.4-macos-aarch64.zip",
+              "sha256": "789924a90303aacf908cb92cdc73114497475f34d51bda2a50f6409638e6c425",
+              "size": 631111
+            },
+            "macos-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.4/rayala.docker-0.1.4-macos-x86_64.zip",
+              "sha256": "f7233b5906ff6d2a4ded1802818c415d4c4306ce09545ab604d41975eaa658fb",
+              "size": 664867
+            },
+            "linux-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.4/rayala.docker-0.1.4-linux-x86_64.zip",
+              "sha256": "baca0b5e19cbaa3c6b966a77f1ff3d3c1c1f1ed298ed773c31cef4739751a09f",
+              "size": 710496
+            },
+            "linux-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.4/rayala.docker-0.1.4-linux-aarch64.zip",
+              "sha256": "00bdd0a185aaff023531a27bc61cae26b8cf4c5840c80859a67e9a6a26e36a66",
+              "size": 699343
+            },
+            "windows-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.4/rayala.docker-0.1.4-windows-x86_64.zip",
+              "sha256": "a9f147eb9d33baea2a6225c7f7eae34c4f48f0fa2a04cac833f42b51e6673642",
+              "size": 639435
+            },
+            "windows-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.docker-0.1.4/rayala.docker-0.1.4-windows-aarch64.zip",
+              "sha256": "aa436d198f0f43a80b63967292cf2d1a5ca67105935793e0940f100d418b719f",
+              "size": 556482
+            }
+          }
+        },
         {
           "version": "0.1.3",
           "engines": "^0.1.34",
@@ -1556,24 +1596,65 @@
         "agent"
       ],
       "icon": {
-        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.3/icon.png",
+        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/icon.png",
         "sha256": "f1c3909fe0f6bfa0800447619bd193bf48e6ee24c4a7e16e4b8255c0dbc07005",
         "size": 10356
       },
       "screenshots": [
         {
-          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.3/screenshot-keys.png",
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/screenshot-keys.png",
           "sha256": "0e5d1110db137860db0e9d3b33dacf40b4a37a6abbd6fddb0519505ede1de396",
           "size": 184238,
           "caption": "The keys grouped by prefix; a hash opened as rows"
         }
       ],
       "readme": {
-        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.3/README.md",
-        "sha256": "972ded009100da6228fb0e58cdcdd5823603eb06428b1aa3167030051d22c049",
-        "size": 2735
+        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/README.md",
+        "sha256": "6cbad01ac22626c62608f426c0dfd04fe9b180ce6e3a4e3b4b518c30fc87ddd3",
+        "size": 2778
       },
       "versions": [
+        {
+          "version": "0.1.4",
+          "engines": "^0.1.38",
+          "date": "2026-12-23",
+          "permissions": [
+            "process",
+            "network"
+          ],
+          "artifacts": {
+            "macos-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/rayala.redis-0.1.4-macos-aarch64.zip",
+              "sha256": "ccd5bda5493e7802bc1eeff1385b0b4bd620de58a68ebdc5a5e51d91791b5f77",
+              "size": 675945
+            },
+            "macos-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/rayala.redis-0.1.4-macos-x86_64.zip",
+              "sha256": "6ea908bbc2772f7a362722148a14a254215a0dc22b7c3632d35ee3efc729aa3e",
+              "size": 707761
+            },
+            "linux-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/rayala.redis-0.1.4-linux-x86_64.zip",
+              "sha256": "8cf51c2039e7bd54b743c29c1089d68140a5acdc547a335cb078a854510ce724",
+              "size": 745507
+            },
+            "linux-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/rayala.redis-0.1.4-linux-aarch64.zip",
+              "sha256": "4ea3b544e8f9091fb6458d8590d7a0e948581b0f7c4257e6df7f2d199c4b9a29",
+              "size": 740035
+            },
+            "windows-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/rayala.redis-0.1.4-windows-x86_64.zip",
+              "sha256": "b6da0604b8696c04cd029ca2181dd9724e12566052cf61618c10c587dff7f123",
+              "size": 633062
+            },
+            "windows-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.redis-0.1.4/rayala.redis-0.1.4-windows-aarch64.zip",
+              "sha256": "12adcb2ed8d1ae8f152a1feb22bdee093b798856df9d1c91cf885fbc8912dbc5",
+              "size": 551811
+            }
+          }
+        },
         {
           "version": "0.1.3",
           "engines": "^0.1.26",
@@ -2096,7 +2177,7 @@
         "agent"
       ],
       "icon": {
-        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.2/icon.png",
+        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/icon.png",
         "sha256": "d12ac6e1ed7e878df89fa2acc2c0bb302070b2b79ccaf4b7458aa7f8594a2437",
         "size": 12015
       },
@@ -2121,11 +2202,52 @@
         }
       ],
       "readme": {
-        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.2/README.md",
-        "sha256": "a1b3cda8f179c88592d92299a12154d03bb757179e6d72b9ad225d19ce06c639",
-        "size": 1722
+        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/README.md",
+        "sha256": "1650bd4f4194e3f5ca49a055c3d550d14a0155f2dd42170af0bbd491e16ed4d5",
+        "size": 1735
       },
       "versions": [
+        {
+          "version": "0.1.3",
+          "engines": "^0.1.38",
+          "date": "2026-12-23",
+          "permissions": [
+            "process",
+            "files"
+          ],
+          "artifacts": {
+            "macos-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/rayala.sqlite-0.1.3-macos-aarch64.zip",
+              "sha256": "05f4f0833d8e3239ef74674a2dc8fd25d84b095e7be6b35877fda3ba8673454a",
+              "size": 1508848
+            },
+            "macos-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/rayala.sqlite-0.1.3-macos-x86_64.zip",
+              "sha256": "0b277e29478c0828512fd3024f1a256c97b43bd0a1ee844c215536a7053f322d",
+              "size": 1599558
+            },
+            "linux-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/rayala.sqlite-0.1.3-linux-x86_64.zip",
+              "sha256": "35efbc547e19d66057fc0edc5d860302d766fa4634064057a8955ea8df5103d8",
+              "size": 1721584
+            },
+            "linux-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/rayala.sqlite-0.1.3-linux-aarch64.zip",
+              "sha256": "cbf72b6b7376ed2060187a04fc4fa1b244f048a19d93ddf66c0eac5a6db95d51",
+              "size": 1700025
+            },
+            "windows-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/rayala.sqlite-0.1.3-windows-x86_64.zip",
+              "sha256": "5f4b466dd06b037ac354e37e35a39f9d8e7348a408b9171af91e32a5c7c954b1",
+              "size": 1481045
+            },
+            "windows-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.sqlite-0.1.3/rayala.sqlite-0.1.3-windows-aarch64.zip",
+              "sha256": "3a4259ea6f8d5d31b88a7df3f7debd55732cfce5acc364fb30042df361a7eea2",
+              "size": 1282417
+            }
+          }
+        },
         {
           "version": "0.1.2",
           "engines": "^0.1.0",
@@ -2482,24 +2604,65 @@
         "agent"
       ],
       "icon": {
-        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.2/icon.png",
+        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.3/icon.png",
         "sha256": "b92e09f002410cdf6b3d6d7eb7b60c49a2252a7283d19174bd6361d67ac96b7d",
         "size": 8858
       },
       "screenshots": [
         {
-          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.2/screenshot-notes.png",
+          "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.3/screenshot-notes.png",
           "sha256": "3bb53a881c25b258b5111ac355eea2ccdd34c89514c002a2d3afa43b9fab4949",
           "size": 377202,
           "caption": "The project's TODO, FIXME and HACK notes, by file"
         }
       ],
       "readme": {
-        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.2/README.md",
+        "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.3/README.md",
         "sha256": "106c581e26e4a37db35fab108125fde8585ad3b83bc33776676bad78b814df46",
         "size": 1307
       },
       "versions": [
+        {
+          "version": "0.1.3",
+          "engines": "^0.1.26",
+          "date": "2026-12-23",
+          "permissions": [
+            "process",
+            "files"
+          ],
+          "artifacts": {
+            "macos-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.3/rayala.todotree-0.1.3-macos-aarch64.zip",
+              "sha256": "c66c3d6a1158fbf58b7987991dba7c7cd9030e9151b7f44b19389eb88f1febbd",
+              "size": 489724
+            },
+            "macos-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.3/rayala.todotree-0.1.3-macos-x86_64.zip",
+              "sha256": "90f4cbffe14819de05cdfe6405325d0df119122d06ad5afdad1d98e2c0799921",
+              "size": 516363
+            },
+            "linux-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.3/rayala.todotree-0.1.3-linux-x86_64.zip",
+              "sha256": "70afe95836a8383317083437506810001ae1800f763c5d24488faff0d2ba7713",
+              "size": 557531
+            },
+            "linux-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.3/rayala.todotree-0.1.3-linux-aarch64.zip",
+              "sha256": "042e847978d0b022802db288445201424d2292c9d53a40c05c7d74a18eff2037",
+              "size": 551064
+            },
+            "windows-x86_64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.3/rayala.todotree-0.1.3-windows-x86_64.zip",
+              "sha256": "a929192cc46a356b8185938761963d7ca82557c3ecfbc0884b37c95240ca7acd",
+              "size": 459477
+            },
+            "windows-aarch64": {
+              "url": "https://github.com/ray-language/ray-sublime-official-extensions/releases/download/rayala.todotree-0.1.3/rayala.todotree-0.1.3-windows-aarch64.zip",
+              "sha256": "e7ccbb42ce15ede694c4445da5021bad4d92126597bc42115e2e66a30463a36b",
+              "size": 393965
+            }
+          }
+        },
         {
           "version": "0.1.2",
           "engines": "^0.1.26",
