@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T11:39:55Z",
+  "generated": "2026-12-25T11:37:42Z",
   "extensions": {
     "rayala.black": {
       "downloads": 109,
@@ -16,7 +16,7 @@
       "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/12"
     },
     "rayala.docker": {
-      "downloads": 958,
+      "downloads": 959,
       "stars": 0,
       "up": 0,
       "down": 0,
@@ -93,21 +93,21 @@
       "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/22"
     },
     "rayala.sql": {
-      "downloads": 786,
+      "downloads": 787,
       "stars": 0,
       "up": 0,
       "down": 0,
       "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/23"
     },
     "rayala.sqlite": {
-      "downloads": 681,
+      "downloads": 682,
       "stars": 0,
       "up": 0,
       "down": 0,
       "discussion": "https://github.com/ray-language/ray-sublime-extensions/discussions/7"
     },
     "rayala.tasks": {
-      "downloads": 696,
+      "downloads": 697,
       "stars": 0,
       "up": 0,
       "down": 0,
